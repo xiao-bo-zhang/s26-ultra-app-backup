@@ -44,3 +44,5 @@ Samsung Galaxy S26 Ultra（SM-S948B，One UI 9.0 / Android 17）已装 App 名�
 - 名单只恢复「装回来」，不含 App 数据和登录状态，数据靠各 App 云同步
 - 侧载 App 需要自己找安装包，名单只记录包名和版本
 - 恢复 App 后再跑 Canta 精简预设，不要首启就精简
+
+仓库含 Orion Store 安装包和 Canta 261212 预设（203系统包，详见 https://github.com/xiao-bo-zhang/samsung-s26-ultra-canta-debloat ）
