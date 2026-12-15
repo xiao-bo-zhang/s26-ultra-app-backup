@@ -45,4 +45,4 @@ Samsung Galaxy S26 Ultra（SM-S948B，One UI 9.0 / Android 17）已装 App 名�
 - 侧载 App 需要自己找安装包，名单只记录包名和版本
 - 恢复 App 后再跑 Canta 精简预设，不要首启就精简
 
-仓库含 Orion Store 安装包和 Canta 261212 预设（203系统包，详见 https://github.com/xiao-bo-zhang/samsung-s26-ultra-canta-debloat ）
+仓库含 Orion Store 安装包和 Canta 预设：当前版 `canta-preset-20261214-207.json`（207 个系统包，2026-12-14），旧版 `canta-preset-261212.json`（203 个系统包）保留备查。仅在 Samsung Galaxy S26 Ultra 上测试过，详见 https://github.com/xiao-bo-zhang/samsung-s26-ultra-canta-debloat
