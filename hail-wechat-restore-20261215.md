@@ -1,3 +1,5 @@
+> **已被取代（2026-12-15）：微信已改用三星安全文件夹隔离，见 wechat-secure-folder-20261215.md。本文件只作历史记录，不要按此恢复。**
+
 # Hail 微信冻结恢复说明（2026-12-15）
 
 适用：Samsung Galaxy S26 Ultra（SM-S948B，One UI 9.0 / Android 17），Niagara 桌面。
