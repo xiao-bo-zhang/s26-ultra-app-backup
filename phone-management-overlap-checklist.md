@@ -1,6 +1,6 @@
 # 手机管理重叠清单（2026-12-15）
 
-原则：一个应用只归一边管。深度休眠管“运行”，ShizuWall 管“联网”，Clash Neo 白名单管“走不走代理”，AppOps 管“后台权限”，Canta 管“删不删包”。叠加前先想清楚，出问题才知道是哪一层。
+原则：一个应用只归一边管。深度休眠管“运行”，ShizuWall 管“联网”，Clash Neo 白名单管“走不走代理”，Guardian 权限页管“高风险权限”，Canta 管“删不删包”。叠加前先想清楚，出问题才知道是哪一层。
 
 ## 绝对不要叠的
 - Clash Neo、Shizuku-Next、ShizuWall、Muse：不要进深度休眠，不要在 ShizuWall 里选中，电池不要受限。任何一层冻住，锁屏断网和代理都会失效，而且看起来像别的故障。
@@ -28,8 +28,10 @@
 - 真正要补的是从不自动休眠名单（“让未使用的应用程序进入休眠”开着而名单为 0）：Clash Neo、ShizuWall、Shizuku-Next、Muse、Home Up、One Hand Operation+、GKD、QuickStar、音乐应用。是否已加未确认。
 - WPS 是唯一例外：ShizuWall 永久不联网，可只把 WPS 加回深度休眠，规则靠已打开的“记住已删除的应用”保留；以后想让它联网，先打开它再去 ShizuWall 取消选中，只移出深度休眠不够。
 
-## 权限工具
-- 揪咪、AppOpsNext、Permission Manager X 功能重叠，只留一个主力（AppOpsNext，Shizuku 直授）。不要三个都装着改同一应用的权限。
+## 权限工具（2026-12-16 更新）
+- 用户 2026-12-16 说 AppOpsNext 不用了，权限审查改由 Orion Store 自带的 Guardian 权限页接班；揪咪只按需看连接，不要再用多个工具改同一应用的权限。
+- Guardian 三个标签分工（已按 Orion 官方功能说明核对）：权限 = 撤销高风险权限；外科级（Surgeon / APK Surgeon） = 把已安装应用的 APK 提取出来，不是管权限、AppOps 或组件开关；系统精简 = 删除/恢复系统包，这一页不要用，删系统包仍归 Canta 207 定版。网络仍归 ShizuWall，Guardian 不管联网。
+- 外科级提取的只是安装包，不含账号、设置等应用数据；分包（split APK）应用是否提取完整尚未验证，不要默认只拿到 base.apk 就能完整恢复。
 - 用这类工具改过的权限写进系统后，卸载工具不会还原。改之前记下改了哪个应用哪一项，否则以后出问题找不到源头。已确认：Nagram X、X 的全屏通知是揪咪关的。
 
 ## 应用商店
