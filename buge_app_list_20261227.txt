@@ -1,6 +1,6 @@
 Buge App Manager - Installed App List
 Generated: 2026-12-27 19:52:41
-Total: 399
+Total: 397
 ============================================================
 
 GenMail
@@ -1039,13 +1039,7 @@ Knox Core Service
   Package: com.samsung.android.mdm
   Version: 1.0
 
-Media File Guardian
-  Package: com.samsung.android.mediaguardian
-  Version: 9.0.07
 
-Memory Guardian
-  Package: com.samsung.android.memoryguardian
-  Version: 9.0.07
 
 Message Guard Sync
   Package: com.samsung.android.messageguardsync
