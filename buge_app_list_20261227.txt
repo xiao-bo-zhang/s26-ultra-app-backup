@@ -1,0 +1,1609 @@
+Buge App Manager - Installed App List
+Generated: 2026-12-27 19:52:41
+Total: 401
+============================================================
+
+GenMail
+  Package: ai.mainfunc.genmail
+  Version: 1.2.2
+
+Perplexity
+  Package: ai.perplexity.app.android
+  Version: 2.109.1
+
+Comet
+  Package: ai.perplexity.comet
+  Version: 1.41.0
+
+Grok
+  Package: ai.x.grok
+  Version: 1.2.66-release.00
+
+Android 系统
+  Package: android
+  Version: 17
+
+android.auto_generated_rro_product__
+  Package: android.auto_generated_rro_product__
+  Version: 1.0
+
+android.auto_generated_rro_vendor__
+  Package: android.auto_generated_rro_vendor__
+  Version: 1.0
+
+YT Music Morphe
+  Package: app.morphe.android.apps.youtube.music
+  Version: 9.35.54
+
+Morphe MicroG
+  Package: app.morphe.android.gms
+  Version: 8.0.0
+
+YouTube Morphe
+  Package: app.morphe.android.youtube
+  Version: 21.35.448
+
+Nicegram
+  Package: app.nicegram
+  Version: 1.68.0
+
+Graphite Flow
+  Package: app.polya.notes
+  Version: 1.7.2
+
+MT管理器
+  Package: bin.mt.plus
+  Version: 2.26.13
+
+Niagara Launcher
+  Package: bitpit.launcher
+  Version: 1.16.40
+
+Proton Mail
+  Package: ch.protonmail.android
+  Version: 7.12.14
+
+招商银行
+  Package: cmb.pb
+  Version: 14.4.0
+
+易捷加油
+  Package: cn.com.hkgt.gasapp
+  Version: 6.2.1
+
+WPS Office
+  Package: cn.wps.moffice_eng
+  Version: 26.11.2
+
+NoMoreBackground
+  Package: com.adilhanney.no_more_background
+  Version: 2.8.2
+
+标签
+  Package: com.android.apps.tag
+  Version: 4.3.08
+
+com.android.appsearch.aiseal.config
+  Package: com.android.appsearch.aiseal.config
+  Version: 17
+
+选择一张照片
+  Package: com.android.avatarpicker
+  Version: 17
+
+com.android.backupconfirm
+  Package: com.android.backupconfirm
+  Version: 17
+
+中国农业银行
+  Package: com.android.bankabc
+  Version: 11.3.1
+
+蓝牙
+  Package: com.android.bluetooth
+  Version: 17
+
+日历
+  Package: com.android.calendar
+  Version: 19.2.8
+
+CameraExtensionsProxy
+  Package: com.android.cameraextensions
+  Version: 17
+
+com.android.carrierconfig
+  Package: com.android.carrierconfig
+  Version: 1.0.0
+
+证书安装程序
+  Package: com.android.certinstaller
+  Version: 17
+
+Chrome
+  Package: com.android.chrome
+  Version: 159.0.8154.112
+
+配套设备管理器
+  Package: com.android.companiondevicemanager
+  Version: 17
+
+com.android.companiondevicemanager.auto_generated_characteristics_rro
+  Package: com.android.companiondevicemanager.auto_generated_characteristics_rro
+  Version: 17
+
+CompOS
+  Package: com.android.compos.payload
+  Version: 17
+
+联系人选择器
+  Package: com.android.contactspicker
+  Version: 17
+
+Credential Manager
+  Package: com.android.credentialmanager
+  Version: 17
+
+com.android.cts.ctsshim
+  Package: com.android.cts.ctsshim
+  Version: 16
+
+com.android.cts.priv.ctsshim
+  Package: com.android.cts.priv.ctsshim
+  Version: 16
+
+设备诊断
+  Package: com.android.devicediagnostics
+  Version: 17
+
+外部存储设备
+  Package: com.android.externalstorage
+  Version: 17
+
+拾色器
+  Package: com.android.eyedropper
+  Version: 17
+
+OsuLogin
+  Package: com.android.hotspot2.osulogin
+  Version: 17
+
+HTML 查看器
+  Package: com.android.htmlviewer
+  Version: 3.0.20
+
+输入设备
+  Package: com.android.inputdevices
+  Version: 17
+
+IntentResolver
+  Package: com.android.intentresolver
+  Version: 2021-11
+
+Gestural Navigation Bar
+  Package: com.android.internal.systemui.navbar.gestural
+  Version: 1.0
+
+3 Button Navigation Bar
+  Package: com.android.internal.systemui.navbar.threebutton
+  Version: 1.0
+
+Transparent navigation bar
+  Package: com.android.internal.systemui.navbar.transparent
+  Version: 1.0
+
+Key Chain
+  Package: com.android.keychain
+  Version: 17
+
+com.android.localtransport
+  Package: com.android.localtransport
+  Version: 17
+
+一体化位置信息
+  Package: com.android.location.fused
+  Version: 17
+
+工作设置
+  Package: com.android.managedprovisioning
+  Version: 17
+
+MmsService
+  Package: com.android.mms.service
+  Version: 17
+
+MTP 主机
+  Package: com.android.mtp
+  Version: 17
+
+NFC 服务
+  Package: com.android.nfc
+  Version: 17
+
+com.android.ons
+  Package: com.android.ons
+  Version: 17
+
+PacProcessor
+  Package: com.android.pacprocessor
+  Version: 17
+
+电话服务
+  Package: com.android.phone
+  Version: 17
+
+com.android.phone.auto_generated_characteristics_rro
+  Package: com.android.phone.auto_generated_characteristics_rro
+  Version: 17
+
+存储已屏蔽的号码
+  Package: com.android.providers.blockednumber
+  Version: 17
+
+日历存储
+  Package: com.android.providers.calendar
+  Version: 12.8.00.7
+
+ContactsKeys Storage
+  Package: com.android.providers.contactkeys
+  Version: 17
+
+内容下载管理器
+  Package: com.android.providers.downloads
+  Version: 17
+
+下载
+  Package: com.android.providers.downloads.ui
+  Version: 17
+
+设置存储
+  Package: com.android.providers.settings
+  Version: 17
+
+电话和短信存储
+  Package: com.android.providers.telephony
+  Version: 17
+
+com.android.providers.telephony.auto_generated_characteristics_rro
+  Package: com.android.providers.telephony.auto_generated_characteristics_rro
+  Version: 17
+
+用户字典
+  Package: com.android.providers.userdictionary
+  Version: 17
+
+ProxyHandler
+  Package: com.android.proxyhandler
+  Version: 17
+
+Notes Role enabled
+  Package: com.android.role.notes.enabled
+  Version: 1.0
+
+Battery Tracker
+  Package: com.android.samsung.batteryusage
+  Version: 9.0.07
+
+Good Guardians Agent
+  Package: com.android.samsung.utilityagent
+  Version: 7.0.08
+
+Good Guardians
+  Package: com.android.samsung.utilityapp
+  Version: 9.0.07
+
+SecureElementApplication
+  Package: com.android.se
+  Version: 17
+
+语音通话
+  Package: com.android.server.telecom
+  Version: 17
+
+com.android.server.telecomui
+  Package: com.android.server.telecomui
+  Version: 17
+
+设置
+  Package: com.android.settings
+  Version: 17
+
+设置建议
+  Package: com.android.settings.intelligence
+  Version: 17
+
+com.android.settings.supervision.overlay
+  Package: com.android.settings.supervision.overlay
+  Version: 17
+
+Shell
+  Package: com.android.shell
+  Version: 17
+
+Sim App Dialog
+  Package: com.android.simappdialog
+  Version: 17
+
+SIM 工具包
+  Package: com.android.stk
+  Version: 17
+
+SIM 工具包
+  Package: com.android.stk2
+  Version: 17
+
+存储空间管理器
+  Package: com.android.storagemanager
+  Version: 17
+
+系统 UI
+  Package: com.android.systemui
+  Version: 17
+
+Noto Serif / Source Sans Pro
+  Package: com.android.theme.font.notoserifsource
+  Version: 1.0
+
+System UWB Resources
+  Package: com.android.uwb.resources
+  Version: T-initial
+
+Google Play 商店
+  Package: com.android.vending
+  Version: 55.1.15-34 [0] [PR] 1047245551
+
+虚拟设备管理器
+  Package: com.android.virtualdevicemanager
+  Version: 17
+
+com.android.virtualdevicemanager.auto_generated_characteristics_rro
+  Package: com.android.virtualdevicemanager.auto_generated_characteristics_rro
+  Version: 17
+
+终端
+  Package: com.android.virtualization.terminal
+  Version: 17
+
+com.android.virtualmachine.res
+  Package: com.android.virtualmachine.res
+  Version: 17
+
+VpnDialogs
+  Package: com.android.vpndialogs
+  Version: 17
+
+com.android.wallpaperbackup
+  Package: com.android.wallpaperbackup
+  Version: 17
+
+com.android.wallpapercropper
+  Package: com.android.wallpapercropper
+  Version: 17
+
+Web 应用服务
+  Package: com.android.webapp.service
+  Version: 0
+
+com.android.wifi.dialog
+  Package: com.android.wifi.dialog
+  Version: 17
+
+系统 WLAN 资源
+  Package: com.android.wifi.resources
+  Version: R-initial
+
+Claude
+  Package: com.anthropic.claude
+  Version: 1.261221.19
+
+apkhome app
+  Package: com.apkhome.app
+  Version: 1.3.1
+
+ShizuWall
+  Package: com.arslan.shizuwall
+  Version: 4.7.2
+
+Aurora Store
+  Package: com.aurora.store
+  Version: 4.8.6
+
+Authenticator
+  Package: com.azure.authenticator
+  Version: 6.2611.7583
+
+BBAE必贝证券
+  Package: com.bbae.anno
+  Version: 9.4.0
+
+bilibili
+  Package: com.bilibili.app.in
+  Version: 6.11.0
+
+暗黑破坏神：不朽
+  Package: com.blizzard.diablo.immortal
+  Version: 5.2.1
+
+Buge App Manager
+  Package: com.buge.appmanager
+  Version: 14.106.173
+
+中国银行
+  Package: com.chinamworld.bocmbci
+  Version: 9.9.40
+
+兴业银行
+  Package: com.cib.cibmb
+  Version: 8.0.6
+
+小草
+  Package: com.cl.newt66y
+  Version: 2.2.9
+
+Elite Memo Pro
+  Package: com.deepanjanxyz.notepad
+  Version: 1.3.0-alpha03
+
+Trader
+  Package: com.devexperts.tdmobile.platform.android.thinkorswim
+  Version: 124.0
+
+中信银行
+  Package: com.ecitic.bank.mobile
+  Version: 12.3.0
+
+支付宝
+  Package: com.eg.android.AlipayGphone
+  Version: 12.12.62.7600
+
+Expressive Aether
+  Package: com.expressiveaether.app
+  Version: 1.1.1
+
+Muse
+  Package: com.facebook.aura
+  Version: 21.0.0.28.138
+
+Meta AI
+  Package: com.facebook.stella
+  Version: 304.1.0.26.160
+
+Firstrade
+  Package: com.firstrade.android
+  Version: 3.23.0
+
+GitHub
+  Package: com.github.android
+  Version: 1.289.1
+
+Clash Neo
+  Package: com.github.clash.neo
+  Version: 2.11.27.14
+
+知乎++
+  Package: com.github.zly2006.zhplus.lite
+  Version: 0.32.1
+
+身份验证器
+  Package: com.google.android.apps.authenticator2
+  Version: 7.2
+
+Gemini
+  Package: com.google.android.apps.bard
+  Version: 1.0.411.1041356000.0-release
+
+Google Wi-Fi Provisioner
+  Package: com.google.android.apps.carrier.carrierwifi
+  Version: 1.7.0.1013535961
+
+密码
+  Package: com.google.android.apps.credentialmanager
+  Version: 2026.11.30.1032459533.0-release
+
+云端硬盘
+  Package: com.google.android.apps.docs
+  Version: 2.26.502.0.all.alldpi
+
+健身
+  Package: com.google.android.apps.fitness
+  Version: 2026.10.22.02.arm64-v8a.release
+
+信息
+  Package: com.google.android.apps.messaging
+  Version: messages.android_20261203_04_RC03.phone_samsung_dynamic
+
+文件极客
+  Package: com.google.android.apps.nbu.files
+  Version: 1.13615.1043354034.0-release
+
+翻译
+  Package: com.google.android.apps.translate
+  Version: 10.47.83.1045337667.6-release
+
+Device Health Services
+  Package: com.google.android.apps.turbo
+  Version: 1.27.0.878899984.android
+
+com.google.android.appsearch.apk
+  Package: com.google.android.appsearch.apk
+  Version: 17
+
+强制门户登录
+  Package: com.google.android.captiveportallogin
+  Version: 17
+
+无线紧急警报
+  Package: com.google.android.cellbroadcastreceiver
+  Version: R-initial
+
+ConfigUpdater
+  Package: com.google.android.configupdater
+  Version: 36.0.5
+
+系统网络连接资源
+  Package: com.google.android.connectivity.resources
+  Version: S-initial
+
+文件
+  Package: com.google.android.documentsui
+  Version: 17
+
+SIM 卡管理工具
+  Package: com.google.android.euicc
+  Version: D.2.1.1006895406-gms
+
+Android Services Library
+  Package: com.google.android.ext.services
+  Version: aml_374233360
+
+Android Shared Library
+  Package: com.google.android.ext.shared
+  Version: 1
+
+Gmail
+  Package: com.google.android.gm
+  Version: 2026.12.07.1044564123.Release
+
+Google Play 服务
+  Package: com.google.android.gms
+  Version: 26.50.31 (260400-1043742057)
+
+com.google.android.gms.policy_sidecar_aps
+  Package: com.google.android.gms.policy_sidecar_aps
+  Version: 251330800025.748366938.748366938
+
+Google
+  Package: com.google.android.googlequicksearchbox
+  Version: 17.84.16.ve.arm64
+
+Google 服务框架
+  Package: com.google.android.gsf
+  Version: 17-15555506
+
+com.google.android.health.connect.backuprestore
+  Package: com.google.android.health.connect.backuprestore
+  Version: 17
+
+Android 无障碍套件
+  Package: com.google.android.marvin.talkback
+  Version: 17.2.0.1032531236
+
+Main components
+  Package: com.google.android.modulemetadata
+  Version: 2026-11-01S+
+
+MultiPacProcessor
+  Package: com.google.android.multipacprocessor
+  Version: 17
+
+网络管理器
+  Package: com.google.android.networkstack
+  Version: 17
+
+Tethering
+  Package: com.google.android.networkstack.tethering
+  Version: 17
+
+com.google.android.networkstack.tethering.overlay
+  Package: com.google.android.networkstack.tethering.overlay
+  Version: 16
+
+com.google.android.overlay.gmsconfig.asi
+  Package: com.google.android.overlay.gmsconfig.asi
+  Version: 1.0
+
+com.google.android.overlay.gmsconfig.common
+  Package: com.google.android.overlay.gmsconfig.common
+  Version: 1.0
+
+com.google.android.overlay.gmsconfig.geotz
+  Package: com.google.android.overlay.gmsconfig.geotz
+  Version: 1.0
+
+com.google.android.overlay.gmsconfig.gsa
+  Package: com.google.android.overlay.gmsconfig.gsa
+  Version: 1.0
+
+com.google.android.overlay.gmsconfig.searchselector
+  Package: com.google.android.overlay.gmsconfig.searchselector
+  Version: 1.0
+
+com.google.android.overlay.modules.captiveportallogin.forframework
+  Package: com.google.android.overlay.modules.captiveportallogin.forframework
+  Version: 1.0
+
+com.google.android.overlay.modules.cellbroadcastreceiver
+  Package: com.google.android.overlay.modules.cellbroadcastreceiver
+  Version: 17
+
+com.google.android.overlay.modules.cellbroadcastservice
+  Package: com.google.android.overlay.modules.cellbroadcastservice
+  Version: 17
+
+com.google.android.overlay.modules.documentsui
+  Package: com.google.android.overlay.modules.documentsui
+  Version: 1.0
+
+com.google.android.overlay.modules.ext.services
+  Package: com.google.android.overlay.modules.ext.services
+  Version: 1.0
+
+com.google.android.overlay.modules.mediaprovider
+  Package: com.google.android.overlay.modules.mediaprovider
+  Version: 17
+
+com.google.android.overlay.modules.modulemetadata.forframework
+  Package: com.google.android.overlay.modules.modulemetadata.forframework
+  Version: 1.0
+
+com.google.android.overlay.modules.permissioncontroller
+  Package: com.google.android.overlay.modules.permissioncontroller
+  Version: 1.0
+
+com.google.android.overlay.modules.permissioncontroller.forframework
+  Package: com.google.android.overlay.modules.permissioncontroller.forframework
+  Version: 1.0
+
+软件包安装程序
+  Package: com.google.android.packageinstaller
+  Version: 17-15544436
+
+Google Partner Setup
+  Package: com.google.android.partnersetup
+  Version: 100.966231907
+
+权限控制器
+  Package: com.google.android.permissioncontroller
+  Version: bml_374239020
+
+照片和视频
+  Package: com.google.android.photopicker
+  Version: 17
+
+媒体选择工具
+  Package: com.google.android.providers.media.module
+  Version: 17
+
+RemoteProvisioner
+  Package: com.google.android.rkpdapp
+  Version: 17
+
+Google 安全中心资源
+  Package: com.google.android.safetycenter.resources
+  Version: 33 system image
+
+com.google.android.sdksandbox
+  Package: com.google.android.sdksandbox
+  Version: T-initial
+
+Android 设置向导
+  Package: com.google.android.setupwizard
+  Version: 236.954580863
+
+签名
+  Package: com.google.android.signature
+  Version: 17
+
+Google 日历同步
+  Package: com.google.android.syncadapters.calendar
+  Version: 2025.10.0-735189449-release
+
+Google 语音识别和语音合成
+  Package: com.google.android.tts
+  Version: googletts.google-speech-apk_20261123.02_p0.1028560934
+
+com.google.android.verifier.overlay
+  Package: com.google.android.verifier.overlay
+  Version: 17
+
+Android System WebView
+  Package: com.google.android.webview
+  Version: 159.0.8154.107
+
+智能镜头
+  Package: com.google.ar.lens
+  Version: 1.18.250731009
+
+Main components
+  Package: com.google.mainline.adservices
+  Version: 2026-10-01T+
+
+Support components
+  Package: com.google.mainline.telemetry
+  Version: 2026-11-01S+
+
+中国移动
+  Package: com.greenpoint.android.mc10086.activity
+  Version: 12.5.9
+
+iGlass Icons
+  Package: com.italiano.iglass
+  Version: 7.3
+
+京东
+  Package: com.jingdong.app.mall
+  Version: 16.2.0
+
+KnoxVpnPacProcessor
+  Package: com.knox.vpn.proxyhandler
+  Version: 17
+
+小黑盒
+  Package: com.max.xiaoheihe
+  Version: 1.3.404
+
+Edge
+  Package: com.microsoft.emmx
+  Version: 159.0.4402.72
+
+Outlook
+  Package: com.microsoft.office.outlook
+  Version: 5.2649.2
+
+OneDrive
+  Package: com.microsoft.skydrive
+  Version: 7.72.1
+
+XBOX
+  Package: com.microsoft.xboxone.smartglass
+  Version: 2611.2.4
+
+Foundation
+  Package: com.monotype.android.font.foundation
+  Version: 3.6.00.0
+
+Roboto
+  Package: com.monotype.android.font.roboto
+  Version: 3.6.00.0
+
+SamsungOne
+  Package: com.monotype.android.font.samsungone
+  Version: 3.6.00.0
+
+Clash Mi
+  Package: com.nebula.clashmi
+  Version: 1.0.35
+
+Karing
+  Package: com.nebula.karing
+  Version: 1.2.29
+
+BooxReader
+  Package: com.onyx.galaxy.global.booxreader
+  Version: 1.3.9.2
+
+ChatGPT
+  Package: com.openai.chatgpt
+  Version: 1.2026.349
+
+奥里昂商店
+  Package: com.orion.store
+  Version: 3.5.8
+
+三星账号
+  Package: com.osp.app.signin
+  Version: 15.7.02.1
+
+MiCTS
+  Package: com.parallelc.micts
+  Version: 2.6
+
+PDFgear Scan
+  Package: com.pdfscanner.pdfscannerandroid
+  Version: 1.13
+
+QDCM-FF
+  Package: com.qti.snapdragon.qdcm_ff
+  Version: 1.0
+
+EmergencyLocServices
+  Package: com.qualcomm.location
+  Version: 1.0
+
+Adreno Graphics Drivers
+  Package: com.qualcomm.qti.gpudrivers.canoe.api36
+  Version: 0.1.0
+
+System Helper Service
+  Package: com.qualcomm.qti.services.systemhelper
+  Version: 1.0
+
+com.qualcomm.timeservice
+  Package: com.qualcomm.timeservice
+  Version: 14
+
+Reddit
+  Package: com.reddit.frontpage
+  Version: 2026.40.0
+
+计算器
+  Package: com.sadellie.unitto
+  Version: Titanium yellow
+
+三星文字转语音引擎
+  Package: com.samsung.SMT
+  Version: 3.5.02.58
+
+辅助功能
+  Package: com.samsung.accessibility
+  Version: 18.0.01.2
+
+IMS Settings
+  Package: com.samsung.advp.imssettings
+  Version: 1.0
+
+ConnectivityOverlay
+  Package: com.samsung.android.ConnectivityOverlay
+  Version: 16
+
+ConnectivityUxOverlay
+  Package: com.samsung.android.ConnectivityUxOverlay
+  Version: 17
+
+FACM
+  Package: com.samsung.android.aircommandmanager
+  Version: 2.3.08
+
+AlwaysOnDisplay
+  Package: com.samsung.android.app.aodservice
+  Version: 8.9.67.3
+
+Nice shot
+  Package: com.samsung.android.app.captureplugin
+  Version: 2.3.11
+
+ClockFace
+  Package: com.samsung.android.app.clockface
+  Version: 3.4.01.3
+
+联系人
+  Package: com.samsung.android.app.contacts
+  Version: 16.3.50.59
+
+壁纸和风格
+  Package: com.samsung.android.app.dressroom
+  Version: 3.0.10.38
+
+esimkeystring
+  Package: com.samsung.android.app.esimkeystring
+  Version: 9.0.00.00
+
+RegiStar
+  Package: com.samsung.android.app.galaxyregistry
+  Version: 1.0.84
+
+Home Up
+  Package: com.samsung.android.app.homestar
+  Version: 18.0.00.42
+
+三星截屏
+  Package: com.samsung.android.app.smartcapture
+  Version: 6.2.45.2
+
+声音挑选程序
+  Package: com.samsung.android.app.soundpicker
+  Version: 10.0.17.6
+
+通话设置
+  Package: com.samsung.android.app.telephonyui
+  Version: 18.1.00.68
+
+EsimClient
+  Package: com.samsung.android.app.telephonyui.esimclient
+  Version: 18.1.00.68
+
+Galaxy App Booster
+  Package: com.samsung.android.appbooster
+  Version: 9.0.07
+
+生物识别
+  Package: com.samsung.android.biometrics.app.setting
+  Version: 1.0.0
+
+护眼模式
+  Package: com.samsung.android.bluelightfilter
+  Version: 5.6.0
+
+通话服务
+  Package: com.samsung.android.callassistant
+  Version: 18.1.00.52
+
+CallBGProvider
+  Package: com.samsung.android.callbgprovider
+  Version: 18.0.00.2
+
+SCameraService
+  Package: com.samsung.android.camerasdkservice
+  Version: 1.1
+
+SCameraXService
+  Package: com.samsung.android.cameraxservice
+  Version: 2.0
+
+配置更新
+  Package: com.samsung.android.cidmanager
+  Version: 6.0.15
+
+ContainerService
+  Package: com.samsung.android.container
+  Version: 17
+
+电话
+  Package: com.samsung.android.dialer
+  Version: 16.3.50.59
+
+SamsungSEAgent
+  Package: com.samsung.android.ese
+  Version: 2.0.14
+
+Game Optimizing Service
+  Package: com.samsung.android.game.gos
+  Version: 4.4.00.30
+
+Good Lock
+  Package: com.samsung.android.goodlock
+  Version: 3.0.16.6
+
+Galaxy Resource Updater
+  Package: com.samsung.android.gru
+  Version: 1.4.35.0
+
+通话
+  Package: com.samsung.android.incallui
+  Version: 18.1.00.86
+
+Device Services
+  Package: com.samsung.android.kgclient
+  Version: 4.0.70
+
+Knox Matrix
+  Package: com.samsung.android.kmxservice
+  Version: 2.0.17.2800
+
+Knox Analytics Uploader
+  Package: com.samsung.android.knox.analytics.uploader
+  Version: 2.1.00.0
+
+KnoxNetworkFilter
+  Package: com.samsung.android.knox.app.networkfilter
+  Version: 2.24
+
+com.samsung.android.knox.attestation
+  Package: com.samsung.android.knox.attestation
+  Version: 1.4.04.4
+
+KnoxCore
+  Package: com.samsung.android.knox.containercore
+  Version: 1.0
+
+com.samsung.android.knox.er
+  Package: com.samsung.android.knox.er
+  Version: 1.0.03.10
+
+KnoxFrameBufferProvider
+  Package: com.samsung.android.knox.kfbp
+  Version: 1.3.01
+
+KnoxNeuralNetworkRuntime
+  Package: com.samsung.android.knox.knnr
+  Version: 1.3.01
+
+KPECore
+  Package: com.samsung.android.knox.kpecore
+  Version: 2.6.04.9
+
+com.samsung.android.knox.mpos
+  Package: com.samsung.android.knox.mpos
+  Version: 1.0.05.4
+
+KnoxPushManager
+  Package: com.samsung.android.knox.pushmanager
+  Version: 1.4.02.6
+
+KnoxSandbox
+  Package: com.samsung.android.knox.sandbox
+  Version: 1.3.01
+
+KnoxZT Framework
+  Package: com.samsung.android.knox.zt.framework
+  Version: 1.4.00.25
+
+slocation
+  Package: com.samsung.android.location
+  Version: 2.2.74
+
+设备维护
+  Package: com.samsung.android.lool
+  Version: 13.8.96.0
+
+Knox Core Service
+  Package: com.samsung.android.mdm
+  Version: 1.0
+
+Media File Guardian
+  Package: com.samsung.android.mediaguardian
+  Version: 9.0.07
+
+Memory Guardian
+  Package: com.samsung.android.memoryguardian
+  Version: 9.0.07
+
+Message Guard Sync
+  Package: com.samsung.android.messageguardsync
+  Version: 1.0.20
+
+MoaiApc
+  Package: com.samsung.android.moaiapc
+  Version: 17
+
+MTP应用程序
+  Package: com.samsung.android.mtp
+  Version: 17
+
+Wi-Fi 小提示
+  Package: com.samsung.android.net.wifi.wifiguider
+  Version: 1.8.05.303
+
+NetworkStackOverlay
+  Package: com.samsung.android.networkstack
+  Version: 17
+
+com.samsung.android.networkstack.tethering.overlay
+  Package: com.samsung.android.networkstack.tethering.overlay
+  Version: 16
+
+NFC
+  Package: com.samsung.android.nfc
+  Version: 17
+
+com.samsung.android.nfc.resources.default
+  Package: com.samsung.android.nfc.resources.default
+  Version: 1.0
+
+权限使用情况
+  Package: com.samsung.android.privacydashboard
+  Version: 18.0.00.13
+
+Filter Provider
+  Package: com.samsung.android.provider.filterprovider
+  Version: 9.6.13
+
+联系人存储
+  Package: com.samsung.android.providers.contacts
+  Version: 16.0.29
+
+FactoryTestProvider
+  Package: com.samsung.android.providers.factory
+  Version: 17
+
+Samsung Media Storage
+  Package: com.samsung.android.providers.media
+  Version: 17.0.12.0
+
+SecTrashProvider
+  Package: com.samsung.android.providers.trash
+  Version: 17.0.07.0
+
+QMDService
+  Package: com.samsung.android.qmdservice
+  Version: 2.0.23
+
+QuickStar
+  Package: com.samsung.android.qstuner
+  Version: 12.0.02.30
+
+SafetyCenterOverlay
+  Package: com.samsung.android.safetycenteroverlay
+  Version: 18.0.00.7
+
+Samsung Core Services
+  Package: com.samsung.android.scs
+  Version: 6.0.01.4
+
+HandwritingService
+  Package: com.samsung.android.sdk.handwriting
+  Version: 2.5.04.3
+
+OCRDataProvider
+  Package: com.samsung.android.sdk.ocr
+  Version: 3.4.03.9
+
+EnvironmentAdaptiveDisplay
+  Package: com.samsung.android.sead
+  Version: 17
+
+SecSoundPicker
+  Package: com.samsung.android.secsoundpicker
+  Version: 4.0.01.18
+
+浮窗指令
+  Package: com.samsung.android.service.aircommand
+  Version: 7.9.17
+
+标签
+  Package: com.samsung.android.service.tagservice
+  Version: 6.0.00.55
+
+单独播放应用程序声音
+  Package: com.samsung.android.setting.multisound
+  Version: 9.0.00.14
+
+SIA
+  Package: com.samsung.android.sia
+  Version: 1.0.00.29
+
+Sim Agent
+  Package: com.samsung.android.simagent
+  Version: 1.3.00.6
+
+com.samsung.android.skpm.agent.SKPMAgentApplication
+  Package: com.samsung.android.skpm.agent
+  Version: 1.0.00-00
+
+应用程序保护
+  Package: com.samsung.android.sm.devicesecurity
+  Version: 10.0.05
+
+SmartFaceService
+  Package: com.samsung.android.smartface
+  Version: 1.0
+
+com.samsung.android.smartface.overlay
+  Package: com.samsung.android.smartface.overlay
+  Version: 1.0
+
+Smart View
+  Package: com.samsung.android.smartmirroring
+  Version: 8.2.28.23
+
+Battery Guardian
+  Package: com.samsung.android.statsd
+  Version: 9.0.07
+
+SVC Agent
+  Package: com.samsung.android.svcagent
+  Version: 7.3.00.13
+
+主题商店服务
+  Package: com.samsung.android.themecenter
+  Version: 17.0.0.0
+
+Thermal Guardian
+  Package: com.samsung.android.thermalguardian
+  Version: 9.0.07
+
+com.samsung.android.uwb.resources
+  Package: com.samsung.android.uwb.resources
+  Version: 1.0
+
+VexFwkService
+  Package: com.samsung.android.vexfwk.service
+  Version: 3.0.00.13
+
+视频播放器
+  Package: com.samsung.android.video
+  Version: 7.4.00.28
+
+com.samsung.android.wallpaper.res
+  Package: com.samsung.android.wallpaper.res
+  Version: 17
+
+WcmUrlsNetworkStackOverlay
+  Package: com.samsung.android.wcmurlsnetworkstack
+  Version: 17
+
+com.samsung.android.wifi.h2e.resources
+  Package: com.samsung.android.wifi.h2e.resources
+  Version: 1.0
+
+WifiIntelligence
+  Package: com.samsung.android.wifi.intelligence
+  Version: 17
+
+com.samsung.android.wifi.largetcpbuffer.resources
+  Package: com.samsung.android.wifi.largetcpbuffer.resources
+  Version: 1.0
+
+com.samsung.android.wifi.p2paware.resources
+  Package: com.samsung.android.wifi.p2paware.resources
+  Version: 1.0
+
+com.samsung.android.wifi.resources
+  Package: com.samsung.android.wifi.resources
+  Version: 1.0
+
+com.samsung.android.wifi.resources.lls
+  Package: com.samsung.android.wifi.resources.lls
+  Version: 1.0
+
+com.samsung.android.wifi.resources.wifilock
+  Package: com.samsung.android.wifi.resources.wifilock
+  Version: 1.0
+
+com.samsung.android.wifi.saeupgradeoffload.resources
+  Package: com.samsung.android.wifi.saeupgradeoffload.resources
+  Version: 1.0
+
+com.samsung.android.wifi.softap.resources
+  Package: com.samsung.android.wifi.softap.resources
+  Version: 1.0
+
+com.samsung.android.wifi.softapqc.resources
+  Package: com.samsung.android.wifi.softapqc.resources
+  Version: 1.0
+
+com.samsung.android.wifi.softapwpathree.resources
+  Package: com.samsung.android.wifi.softapwpathree.resources
+  Version: 1.0
+
+DrmBigdata
+  Package: com.samsung.drm
+  Version: 17
+
+DrmEventapp
+  Package: com.samsung.drmboost
+  Version: 17
+
+SamsungEuiccService
+  Package: com.samsung.euicc
+  Version: 9.0.00.00
+
+FaceService
+  Package: com.samsung.faceservice
+  Version: 12.1.13
+
+Samsung SM8850 GameDriver
+  Package: com.samsung.gamedriver.sm8850
+  Version: 17.0.00.0
+
+Gestural Navigation Bar
+  Package: com.samsung.internal.systemui.navbar.gestural_no_hint
+  Version: 1.0
+
+Gestural Navigation Bar
+  Package: com.samsung.internal.systemui.navbar.sec_gestural
+  Version: 1.0
+
+Gestural Navigation Bar
+  Package: com.samsung.internal.systemui.navbar.sec_gestural_no_hint
+  Version: 1.0
+
+KLMS Agent
+  Package: com.samsung.klmsagent
+  Version: 1.5.00
+
+安全文件夹
+  Package: com.samsung.knox.securefolder
+  Version: 2.0.30.32
+
+OdaAgent
+  Package: com.samsung.oda.agent
+  Version: 6.0.00.42
+
+CSC
+  Package: com.samsung.sec.android.application.csc
+  Version: 1.0.1.0
+
+已解锁网络
+  Package: com.samsung.ssu
+  Version: 1.5.71
+
+LockStar
+  Package: com.samsung.systemui.lockstar
+  Version: 9.0.00.5
+
+NavStar
+  Package: com.samsung.systemui.navillera
+  Version: 9.5.01.2
+
+Tethering Provision
+  Package: com.samsung.unifiedtp
+  Version: 2.0.00.9
+
+美团
+  Package: com.sankuai.meituan
+  Version: 12.70.402
+
+渣打银行中国
+  Package: com.scb.poc.bmw
+  Version: 3.1.0
+
+PS App
+  Package: com.scee.psxandroid
+  Version: 26.11.2
+
+Schwab
+  Package: com.schwab.mobile
+  Version: 16.11.0.61
+
+PhoneNumberService
+  Package: com.sec.android.app.RilPhoneNumberService
+  Version: 1.0.0
+
+相机
+  Package: com.sec.android.app.camera
+  Version: 17.0.00.43
+
+时钟
+  Package: com.sec.android.app.clockpackage
+  Version: 12.6.01.1
+
+com.sec.android.app.googlelpaoverlay
+  Package: com.sec.android.app.googlelpaoverlay
+  Version: 17
+
+One UI 主屏幕
+  Package: com.sec.android.app.launcher
+  Version: 18.0.07.53
+
+Samsung Music
+  Package: com.sec.android.app.music
+  Version: 16.2.46.0
+
+我的文件
+  Package: com.sec.android.app.myfiles
+  Version: 15.6.03.3
+
+工具
+  Package: com.sec.android.app.quicktool
+  Version: 18.0.00.9
+
+音质和音效
+  Package: com.sec.android.app.soundalive
+  Version: 17.0.23
+
+录音机
+  Package: com.sec.android.app.voicenote
+  Version: 21.5.92.11
+
+WlanTest
+  Package: com.sec.android.app.wlantest
+  Version: 1.1.0
+
+相册
+  Package: com.sec.android.gallery3d
+  Version: 15.9.02.2
+
+Samsung Device Health Manager Service
+  Package: com.sec.android.sdhms
+  Version: 1.0.0
+
+软件更新
+  Package: com.sec.android.soagent
+  Version: 7.8.01
+
+TetheringAutomation
+  Package: com.sec.automation
+  Version: 2.0.1
+
+Enrollment Service
+  Package: com.sec.enterprise.knox.cloudmdm.smdms
+  Version: 2.4.00.4
+
+com.sec.epdg
+  Package: com.sec.epdg
+  Version: 17
+
+IMS Service
+  Package: com.sec.imsservice
+  Version: 6.0.261203.0
+
+Samsung Location SDK
+  Package: com.sec.location.nsflp2
+  Version: 6.5.06
+
+NrsaEntitlement
+  Package: com.sec.nrsaentitlement
+  Version: 17
+
+com.sec.phone
+  Package: com.sec.phone
+  Version: 1.0
+
+Samsung Call Media
+  Package: com.sec.sve
+  Version: 1.0
+
+Wi-Fi 通话
+  Package: com.sec.unifiedwfc
+  Version: 8.5.06.35
+
+USBSettings
+  Package: com.sec.usbsettings
+  Version: 1.0
+
+Sleep Secret
+  Package: com.sleepsecret.sleep_secret
+  Version: 2.35.1
+
+什么值得买
+  Package: com.smzdm.client.android
+  Version: 11.2.10
+
+闲鱼
+  Package: com.taobao.idlefish
+  Version: 7.29.52.2
+
+淘宝
+  Package: com.taobao.taobao
+  Version: 10.69.10
+
+Star Force
+  Package: com.tbg.nova.gp
+  Version: 14.0.2
+
+交管12123
+  Package: com.tmri.app.main
+  Version: 3.6.0
+
+Wise
+  Package: com.transferwise.android
+  Version: 9.56.3
+
+X
+  Package: com.twitter.android
+  Version: 12.48.1-prod.01
+
+Steam
+  Package: com.valvesoftware.android.steam.community
+  Version: 3.10.14
+
+CK_sally
+  Package: com.watchfacestudio.ck_sally
+  Version: 1.0.0
+
+Outdoor_activity
+  Package: com.watchfacestudio.outdoor_activity
+  Version: 2.0.0
+
+LILO来乐
+  Package: com.wensheng.lilo
+  Version: 1.0.11
+
+WhatsApp
+  Package: com.whatsapp
+  Version: 2.26.49.97
+
+3DM游戏
+  Package: com.ws3dm.game
+  Version: 3.7.1
+
+软件更新
+  Package: com.wssyncmldm
+  Version: 4.6.20
+
+俄罗斯方块
+  Package: com.xiaobo.tetris
+  Version: 2.1
+
+Xodo
+  Package: com.xodo.pdf.reader
+  Version: 11.2.0
+
+揪咪
+  Package: com.ybblab.jiumi
+  Version: 0.9.4
+
+肯德基
+  Package: com.yek.android.kfc.activitys
+  Version: 6.40.0
+
+有道翻译官
+  Package: com.youdao.translator
+  Version: 4.3.51
+
+知乎
+  Package: com.zhihu.android
+  Version: 9.39.0
+
+ZA Bank
+  Package: com.zhongan.ibank
+  Version: 3.9.32
+
+中信证券
+  Package: com.zxscnew
+  Version: 7.03.019
+
+GboardWu
+  Package: dev.jason.com.google.android.inputmethod.latin
+  Version: 18.5.4.993608717-release-arm64-v8a
+
+SD Maid SE
+  Package: eu.darken.sdmse
+  Version: 2.3.0-rc0
+
+Icon Pack Studio
+  Package: ginlemon.iconpackstudio
+  Version: 3.0 build 000
+
+Exported Icon Pack
+  Package: ginlemon.iconpackstudio.exported
+  Version: 1.0
+
+香港汇丰流动理财
+  Package: hk.com.hsbc.hsbchkmobilebanking
+  Version: 5.4.4
+
+Reward+
+  Package: hk.com.hsbc.hsbchkrewards
+  Version: 3.18
+
+私人健身教练
+  Package: homeworkout.homeworkouts.noequipment
+  Version: 1.6.4
+
+Canta
+  Package: io.github.samolego.canta
+  Version: 4.1.0
+
+GKD
+  Package: li.songe.gkd
+  Version: 1.13.2
+
+ShizuStore
+  Package: me.timschneeberger.shizustore
+  Version: 1.5.3
+
+FlexCalc
+  Package: mobi.appplus.calculator.plus
+  Version: 3.0.1-3
+
+Today Weather
+  Package: mobi.lockdown.weather
+  Version: 2.6.1-5
+
+Shizuku-Next
+  Package: moe.shizuku.privileged.api
+  Version: 14.0.47-next
+
+Zedge
+  Package: net.zedge.android
+  Version: 9.16.0
+
+F-Droid
+  Package: org.fdroid.fdroid
+  Version: 2.0.3
+
+Notes
+  Package: org.secuso.privacyfriendlynotes
+  Version: 2.2.2
+
+Turrit
+  Package: org.telegram.group
+  Version: 1.9.0.5.2
+
+Manus
+  Package: tech.butterfly.app
+  Version: 26.21.1
+
+TxPwrAdmin
+  Package: vendor.qti.data.txpwradmin
+  Version: 16.35
+
+CACertApp
+  Package: vendor.qti.hardware.cacert.server
+  Version: 16.3
+
+Komi Store
+  Package: zed.rainxch.githubstore
+  Version: 1.9.4
+
