@@ -1,0 +1,304 @@
+{
+  "schema": "shizuwall.preferences",
+  "version": 3,
+  "exported_at": 1798372166349,
+  "files": {
+    "ShizuWallPrefs": {
+      "entries": [
+        {
+          "key": "active_profile_id",
+          "type": "string",
+          "value": "db60add0-78c9-434c-be15-8e104bfe5a0b"
+        },
+        {
+          "key": "app_modes_json",
+          "type": "string",
+          "value": "{\"com.google.android.gm\":2,\"app.morphe.android.youtube\":1,\"com.expressiveaether.app\":2,\"org.fdroid.fdroid\":2,\"com.android.calendar\":2,\"ch.protonmail.android\":2,\"com.tbg.nova.gp\":2,\"com.microsoft.office.outlook\":2,\"app.nicegram\":2,\"me.timschneeberger.shizustore\":2,\"net.zedge.android\":2,\"com.samsung.android.app.aodservice\":2,\"com.zhihu.android\":2,\"com.microsoft.emmx\":2,\"com.reddit.frontpage\":2,\"app.morphe.android.apps.youtube.music\":1,\"com.github.zly2006.zhplus.lite\":2,\"com.apkhome.app\":2,\"com.twitter.android\":2,\"mobi.lockdown.weather\":2,\"com.orion.store\":2,\"com.facebook.stella\":2,\"com.azure.authenticator\":2,\"com.aurora.store\":2,\"cmb.pb\":2,\"com.sleepsecret.sleep_secret\":1,\"com.italiano.iglass\":2,\"ginlemon.iconpackstudio\":2,\"zed.rainxch.githubstore\":2,\"com.google.android.googlequicksearchbox\":2,\"com.whatsapp\":2,\"com.nebula.clashmi\":2,\"com.tmri.app.main\":2,\"com.nebula.karing\":2,\"org.telegram.group\":2,\"com.samsung.android.app.clockface\":2,\"com.samsung.android.goodlock\":1,\"com.google.android.apps.docs\":2,\"com.scee.psxandroid\":2,\"com.smzdm.client.android\":2,\"com.cib.cibmb\":2,\"com.microsoft.xboxone.smartglass\":2,\"com.scb.poc.bmw\":2,\"com.zxscnew\":2,\"com.bbae.anno\":2,\"com.devexperts.tdmobile.platform.android.thinkorswim\":2,\"homeworkout.homeworkouts.noequipment\":2,\"com.valvesoftware.android.steam.community\":2,\"com.github.android\":2,\"com.taobao.taobao\":2,\"cn.com.hkgt.gasapp\":2,\"com.blizzard.diablo.immortal\":2,\"com.anthropic.claude\":2,\"com.chinamworld.bocmbci\":2,\"tech.butterfly.app\":2,\"ai.mainfunc.genmail\":2,\"li.songe.gkd\":2,\"com.max.xiaoheihe\":2,\"ai.x.grok\":2,\"com.taobao.idlefish\":2,\"com.youdao.translator\":2,\"com.android.bankabc\":2,\"com.yek.android.kfc.activitys\":2,\"com.jingdong.app.mall\":2,\"hk.com.hsbc.hsbchkrewards\":2,\"com.google.android.apps.fitness\":2,\"com.sankuai.meituan\":2,\"com.greenpoint.android.mc10086.activity\":2,\"com.zhongan.ibank\":2,\"com.ecitic.bank.mobile\":2,\"com.openai.chatgpt\":2,\"com.firstrade.android\":2,\"com.eg.android.AlipayGphone\":2,\"ai.perplexity.app.android\":2,\"com.transferwise.android\":2,\"ai.perplexity.comet\":2,\"com.cl.newt66y\":2,\"com.ws3dm.game\":2,\"com.pdfscanner.pdfscannerandroid\":2,\"hk.com.hsbc.hsbchkmobilebanking\":2,\"com.google.android.apps.translate\":2,\"com.schwab.mobile\":2,\"com.google.android.gms\":2,\"com.android.systemui\":2,\"com.google.android.webview\":2,\"com.google.android.syncadapters.calendar\":2,\"com.android.chrome\":2,\"com.android.vending\":2,\"com.samsung.android.smartmirroring\":2,\"com.samsung.knox.securefolder\":2,\"com.android.providers.calendar\":2,\"com.osp.app.signin\":2}"
+        },
+        {
+          "key": "auto_enable_on_profile_activate",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "auto_enable_on_shizuku_start",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "favorite_apps",
+          "type": "string_set",
+          "value": [
+            "com.android.samsung.utilityapp",
+            "com.facebook.aura",
+            "com.github.clash.neo",
+            "com.samsung.android.goodlock"
+          ]
+        },
+        {
+          "key": "firewall_mode",
+          "type": "string",
+          "value": "HYBRID"
+        },
+        {
+          "key": "hide_no_internet_apps",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "hide_unblockable_apps",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "keep_error_apps_selected",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "key": "last_seen_changelog",
+          "type": "string",
+          "value": "09026fe5bdd13500"
+        },
+        {
+          "key": "move_selected_top",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "key": "profiles_json",
+          "type": "string",
+          "value": "[{\"id\":\"db60add0-78c9-434c-be15-8e104bfe5a0b\",\"name\":\"a\",\"packages\":[\"com.sec.android.app.myfiles\",\"com.nebula.karing\",\"com.youdao.translator\",\"com.samsung.android.knox.sandbox\",\"com.android.pacprocessor\",\"com.samsung.android.kmxservice\",\"com.samsung.android.service.tagservice\",\"com.tmri.app.main\",\"com.android.hotspot2.osulogin\",\"com.samsung.android.gru\",\"tech.butterfly.app\",\"com.sec.android.app.launcher\",\"com.android.webapp.service\",\"com.google.android.partnersetup\",\"com.google.android.tts\",\"vendor.qti.data.txpwradmin\",\"com.twitter.android\",\"com.scb.poc.bmw\",\"com.firstrade.android\",\"com.cib.cibmb\",\"com.microsoft.xboxone.smartglass\",\"com.sec.android.app.clockpackage\",\"com.zhongan.ibank\",\"com.google.android.sdksandbox\",\"com.google.android.rkpdapp\",\"com.samsung.android.service.aircommand\",\"com.smzdm.client.android\",\"com.bbae.anno\",\"com.greenpoint.android.mc10086.activity\",\"com.sankuai.meituan\",\"com.sadellie.unitto\",\"com.xodo.pdf.reader\",\"com.nebula.clashmi\",\"com.orion.store\",\"hk.com.hsbc.hsbchkmobilebanking\",\"com.google.android.apps.messaging\",\"com.samsung.android.app.contacts\",\"com.google.android.googlequicksearchbox\",\"io.github.samolego.canta\",\"com.google.ar.lens\",\"com.samsung.android.scs\",\"org.fdroid.fdroid\",\"com.samsung.android.knox.analytics.uploader\",\"com.wensheng.lilo\",\"com.microsoft.skydrive\",\"ch.protonmail.android\",\"ai.x.grok\",\"eu.darken.sdmse\",\"com.onyx.galaxy.global.booxreader\",\"com.samsung.android.smartmirroring\",\"com.max.xiaoheihe\",\"com.aurora.store\",\"com.chinamworld.bocmbci\",\"com.taobao.idlefish\",\"ai.perplexity.app.android\",\"ai.mainfunc.genmail\",\"com.samsung.ssu\",\"com.android.bankabc\",\"com.samsung.android.app.smartcapture\",\"com.osp.app.signin\",\"com.sec.android.gallery3d\",\"cmb.pb\",\"com.samsung.android.net.wifi.wifiguider\",\"com.anthropic.claude\",\"com.cl.newt66y\",\"zed.rainxch.githubstore\",\"com.android.calendar\",\"com.italiano.iglass\",\"com.jingdong.app.mall\",\"dev.jason.com.google.android.inputmethod.latin\",\"net.zedge.android\",\"com.schwab.mobile\",\"com.google.android.apps.translate\",\"com.google.android.apps.turbo\",\"org.telegram.group\",\"cn.com.hkgt.gasapp\",\"com.ybblab.jiumi\",\"ginlemon.iconpackstudio\",\"com.zxscnew\",\"com.google.android.setupwizard\",\"com.samsung.android.knox.kpecore\",\"com.sec.android.app.music\",\"com.microsoft.emmx\",\"com.samsung.android.app.clockface\",\"com.sec.android.app.camera\",\"com.samsung.android.bluelightfilter\",\"com.transferwise.android\",\"com.android.intentresolver\",\"com.google.android.syncadapters.calendar\",\"com.microsoft.office.outlook\",\"com.buge.appmanager\",\"com.android.providers.calendar\",\"com.android.virtualization.terminal\",\"com.samsung.android.app.soundpicker\",\"com.samsung.android.video\",\"bin.mt.plus\",\"com.android.vending\",\"com.samsung.android.sm.devicesecurity\",\"com.github.android\",\"me.timschneeberger.shizustore\",\"bitpit.launcher\",\"com.google.android.apps.nbu.files\",\"com.samsung.android.app.telephonyui.esimclient\",\"com.android.chrome\",\"com.android.devicediagnostics\",\"com.tbg.nova.gp\",\"com.scee.psxandroid\",\"com.android.managedprovisioning\",\"com.pdfscanner.pdfscannerandroid\",\"com.devexperts.tdmobile.platform.android.thinkorswim\",\"com.openai.chatgpt\",\"com.ws3dm.game\",\"com.google.android.apps.docs\",\"com.facebook.stella\",\"homeworkout.homeworkouts.noequipment\",\"com.yek.android.kfc.activitys\",\"com.reddit.frontpage\",\"com.azure.authenticator\",\"com.eg.android.AlipayGphone\",\"com.expressiveaether.app\",\"com.samsung.android.dialer\",\"com.zhihu.android\",\"com.samsung.android.mdm\",\"app.nicegram\",\"com.apkhome.app\",\"com.sec.enterprise.knox.cloudmdm.smdms\",\"com.sec.android.app.voicenote\",\"com.google.android.marvin.talkback\",\"com.taobao.taobao\",\"com.android.proxyhandler\",\"com.blizzard.diablo.immortal\",\"com.sec.unifiedwfc\",\"com.whatsapp\",\"com.valvesoftware.android.steam.community\",\"ai.perplexity.comet\",\"com.google.android.ext.services\",\"com.google.android.apps.fitness\",\"com.github.zly2006.zhplus.lite\",\"cn.wps.moffice_eng\",\"com.android.samsung.utilityapp\",\"com.sec.android.app.soundalive\",\"com.samsung.knox.securefolder\",\"com.samsung.klmsagent\",\"com.google.android.gm\",\"hk.com.hsbc.hsbchkrewards\",\"com.samsung.android.sdk.handwriting\",\"com.ecitic.bank.mobile\",\"com.samsung.android.sia\",\"com.google.android.apps.authenticator2\",\"com.google.android.configupdater\",\"com.google.android.apps.carrier.carrierwifi\",\"com.samsung.android.game.gos\"],\"mode\":\"HYBRID\",\"appModes\":\"{\\\"com.google.android.gm\\\":2,\\\"app.morphe.android.youtube\\\":1,\\\"com.expressiveaether.app\\\":2,\\\"org.fdroid.fdroid\\\":2,\\\"com.android.calendar\\\":2,\\\"ch.protonmail.android\\\":2,\\\"com.tbg.nova.gp\\\":2,\\\"com.microsoft.office.outlook\\\":2,\\\"app.nicegram\\\":2,\\\"me.timschneeberger.shizustore\\\":2,\\\"net.zedge.android\\\":2,\\\"com.samsung.android.app.aodservice\\\":2,\\\"com.zhihu.android\\\":2,\\\"com.microsoft.emmx\\\":2,\\\"com.reddit.frontpage\\\":2,\\\"app.morphe.android.apps.youtube.music\\\":1,\\\"com.github.zly2006.zhplus.lite\\\":2,\\\"com.apkhome.app\\\":2,\\\"com.twitter.android\\\":2,\\\"mobi.lockdown.weather\\\":2,\\\"com.orion.store\\\":2,\\\"com.facebook.stella\\\":2,\\\"com.azure.authenticator\\\":2,\\\"com.aurora.store\\\":2,\\\"cmb.pb\\\":2,\\\"com.sleepsecret.sleep_secret\\\":1,\\\"com.italiano.iglass\\\":2,\\\"ginlemon.iconpackstudio\\\":2,\\\"zed.rainxch.githubstore\\\":2,\\\"com.google.android.googlequicksearchbox\\\":2,\\\"com.whatsapp\\\":2,\\\"com.nebula.clashmi\\\":2,\\\"com.tmri.app.main\\\":2,\\\"com.nebula.karing\\\":2,\\\"org.telegram.group\\\":2,\\\"com.samsung.android.app.clockface\\\":2,\\\"com.samsung.android.goodlock\\\":1,\\\"com.google.android.apps.docs\\\":2,\\\"com.scee.psxandroid\\\":2,\\\"com.smzdm.client.android\\\":2,\\\"com.cib.cibmb\\\":2,\\\"com.microsoft.xboxone.smartglass\\\":2,\\\"com.scb.poc.bmw\\\":2,\\\"com.zxscnew\\\":2,\\\"com.bbae.anno\\\":2,\\\"com.devexperts.tdmobile.platform.android.thinkorswim\\\":2,\\\"homeworkout.homeworkouts.noequipment\\\":2,\\\"com.valvesoftware.android.steam.community\\\":2,\\\"com.github.android\\\":2,\\\"com.taobao.taobao\\\":2,\\\"cn.com.hkgt.gasapp\\\":2,\\\"com.blizzard.diablo.immortal\\\":2,\\\"com.anthropic.claude\\\":2,\\\"com.chinamworld.bocmbci\\\":2,\\\"tech.butterfly.app\\\":2,\\\"ai.mainfunc.genmail\\\":2,\\\"li.songe.gkd\\\":2,\\\"com.max.xiaoheihe\\\":2,\\\"ai.x.grok\\\":2,\\\"com.taobao.idlefish\\\":2,\\\"com.youdao.translator\\\":2,\\\"com.android.bankabc\\\":2,\\\"com.yek.android.kfc.activitys\\\":2,\\\"com.jingdong.app.mall\\\":2,\\\"hk.com.hsbc.hsbchkrewards\\\":2,\\\"com.google.android.apps.fitness\\\":2,\\\"com.sankuai.meituan\\\":2,\\\"com.greenpoint.android.mc10086.activity\\\":2,\\\"com.zhongan.ibank\\\":2,\\\"com.ecitic.bank.mobile\\\":2,\\\"com.openai.chatgpt\\\":2,\\\"com.firstrade.android\\\":2,\\\"com.eg.android.AlipayGphone\\\":2,\\\"ai.perplexity.app.android\\\":2,\\\"com.transferwise.android\\\":2,\\\"ai.perplexity.comet\\\":2,\\\"com.cl.newt66y\\\":2,\\\"com.ws3dm.game\\\":2,\\\"com.pdfscanner.pdfscannerandroid\\\":2,\\\"hk.com.hsbc.hsbchkmobilebanking\\\":2,\\\"com.google.android.apps.translate\\\":2,\\\"com.schwab.mobile\\\":2,\\\"com.google.android.gms\\\":2,\\\"com.android.systemui\\\":2,\\\"com.google.android.webview\\\":2,\\\"com.google.android.syncadapters.calendar\\\":2,\\\"com.android.chrome\\\":2,\\\"com.android.vending\\\":2,\\\"com.samsung.android.smartmirroring\\\":2,\\\"com.samsung.knox.securefolder\\\":2,\\\"com.android.providers.calendar\\\":2,\\\"com.osp.app.signin\\\":2}\",\"showSystem\":true,\"createdAt\":1798372043097,\"icon\":\"\",\"tileSlot\":-1}]"
+        },
+        {
+          "key": "remember_disabled_apps",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "screen_lock_delay_seconds",
+          "type": "int",
+          "value": 10
+        },
+        {
+          "key": "selected_apps",
+          "type": "string_set",
+          "value": [
+            "ai.mainfunc.genmail",
+            "ai.perplexity.app.android",
+            "ai.perplexity.comet",
+            "ai.x.grok",
+            "app.nicegram",
+            "bin.mt.plus",
+            "bitpit.launcher",
+            "ch.protonmail.android",
+            "cmb.pb",
+            "cn.com.hkgt.gasapp",
+            "cn.wps.moffice_eng",
+            "com.android.bankabc",
+            "com.android.calendar",
+            "com.android.chrome",
+            "com.android.devicediagnostics",
+            "com.android.hotspot2.osulogin",
+            "com.android.intentresolver",
+            "com.android.managedprovisioning",
+            "com.android.pacprocessor",
+            "com.android.providers.calendar",
+            "com.android.proxyhandler",
+            "com.android.samsung.utilityapp",
+            "com.android.vending",
+            "com.android.virtualization.terminal",
+            "com.android.webapp.service",
+            "com.anthropic.claude",
+            "com.apkhome.app",
+            "com.aurora.store",
+            "com.azure.authenticator",
+            "com.bbae.anno",
+            "com.blizzard.diablo.immortal",
+            "com.buge.appmanager",
+            "com.chinamworld.bocmbci",
+            "com.cib.cibmb",
+            "com.cl.newt66y",
+            "com.devexperts.tdmobile.platform.android.thinkorswim",
+            "com.ecitic.bank.mobile",
+            "com.eg.android.AlipayGphone",
+            "com.expressiveaether.app",
+            "com.facebook.stella",
+            "com.firstrade.android",
+            "com.github.android",
+            "com.github.zly2006.zhplus.lite",
+            "com.google.android.apps.authenticator2",
+            "com.google.android.apps.carrier.carrierwifi",
+            "com.google.android.apps.docs",
+            "com.google.android.apps.fitness",
+            "com.google.android.apps.messaging",
+            "com.google.android.apps.nbu.files",
+            "com.google.android.apps.translate",
+            "com.google.android.apps.turbo",
+            "com.google.android.configupdater",
+            "com.google.android.ext.services",
+            "com.google.android.gm",
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.marvin.talkback",
+            "com.google.android.partnersetup",
+            "com.google.android.rkpdapp",
+            "com.google.android.sdksandbox",
+            "com.google.android.setupwizard",
+            "com.google.android.syncadapters.calendar",
+            "com.google.android.tts",
+            "com.google.ar.lens",
+            "com.greenpoint.android.mc10086.activity",
+            "com.italiano.iglass",
+            "com.jingdong.app.mall",
+            "com.max.xiaoheihe",
+            "com.microsoft.emmx",
+            "com.microsoft.office.outlook",
+            "com.microsoft.skydrive",
+            "com.microsoft.xboxone.smartglass",
+            "com.nebula.clashmi",
+            "com.nebula.karing",
+            "com.onyx.galaxy.global.booxreader",
+            "com.openai.chatgpt",
+            "com.orion.store",
+            "com.osp.app.signin",
+            "com.pdfscanner.pdfscannerandroid",
+            "com.reddit.frontpage",
+            "com.sadellie.unitto",
+            "com.samsung.android.app.clockface",
+            "com.samsung.android.app.contacts",
+            "com.samsung.android.app.smartcapture",
+            "com.samsung.android.app.soundpicker",
+            "com.samsung.android.app.telephonyui.esimclient",
+            "com.samsung.android.bluelightfilter",
+            "com.samsung.android.dialer",
+            "com.samsung.android.game.gos",
+            "com.samsung.android.gru",
+            "com.samsung.android.kmxservice",
+            "com.samsung.android.knox.analytics.uploader",
+            "com.samsung.android.knox.kpecore",
+            "com.samsung.android.knox.sandbox",
+            "com.samsung.android.mdm",
+            "com.samsung.android.net.wifi.wifiguider",
+            "com.samsung.android.scs",
+            "com.samsung.android.sdk.handwriting",
+            "com.samsung.android.service.aircommand",
+            "com.samsung.android.service.tagservice",
+            "com.samsung.android.sia",
+            "com.samsung.android.sm.devicesecurity",
+            "com.samsung.android.smartmirroring",
+            "com.samsung.android.video",
+            "com.samsung.klmsagent",
+            "com.samsung.knox.securefolder",
+            "com.samsung.ssu",
+            "com.sankuai.meituan",
+            "com.scb.poc.bmw",
+            "com.scee.psxandroid",
+            "com.schwab.mobile",
+            "com.sec.android.app.camera",
+            "com.sec.android.app.clockpackage",
+            "com.sec.android.app.launcher",
+            "com.sec.android.app.music",
+            "com.sec.android.app.myfiles",
+            "com.sec.android.app.soundalive",
+            "com.sec.android.app.voicenote",
+            "com.sec.android.gallery3d",
+            "com.sec.enterprise.knox.cloudmdm.smdms",
+            "com.sec.unifiedwfc",
+            "com.smzdm.client.android",
+            "com.taobao.idlefish",
+            "com.taobao.taobao",
+            "com.tbg.nova.gp",
+            "com.tmri.app.main",
+            "com.transferwise.android",
+            "com.twitter.android",
+            "com.valvesoftware.android.steam.community",
+            "com.wensheng.lilo",
+            "com.whatsapp",
+            "com.ws3dm.game",
+            "com.xodo.pdf.reader",
+            "com.ybblab.jiumi",
+            "com.yek.android.kfc.activitys",
+            "com.youdao.translator",
+            "com.zhihu.android",
+            "com.zhongan.ibank",
+            "com.zxscnew",
+            "dev.jason.com.google.android.inputmethod.latin",
+            "eu.darken.sdmse",
+            "ginlemon.iconpackstudio",
+            "hk.com.hsbc.hsbchkmobilebanking",
+            "hk.com.hsbc.hsbchkrewards",
+            "homeworkout.homeworkouts.noequipment",
+            "io.github.samolego.canta",
+            "me.timschneeberger.shizustore",
+            "net.zedge.android",
+            "org.fdroid.fdroid",
+            "org.telegram.group",
+            "tech.butterfly.app",
+            "vendor.qti.data.txpwradmin",
+            "zed.rainxch.githubstore"
+          ]
+        },
+        {
+          "key": "selected_count",
+          "type": "int",
+          "value": 152
+        },
+        {
+          "key": "show_system_apps",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "skip_enable_confirm",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "skip_error_dialog",
+          "type": "boolean",
+          "value": false
+        },
+        {
+          "key": "sort_order",
+          "type": "string",
+          "value": "INSTALL_TIME"
+        },
+        {
+          "key": "use_amoled_black",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "vpn_parked_apps",
+          "type": "string_set",
+          "value": []
+        },
+        {
+          "key": "working_mode",
+          "type": "string",
+          "value": "SHIZUKU"
+        }
+      ]
+    },
+    "app_prefs": {
+      "entries": [
+        {
+          "key": "onboarding_complete",
+          "type": "boolean",
+          "value": true
+        },
+        {
+          "key": "tour_shown",
+          "type": "boolean",
+          "value": true
+        }
+      ]
+    },
+    "ladb_prefs": {
+      "entries": []
+    },
+    "daemon_prefs": {
+      "entries": []
+    }
+  }
+}
