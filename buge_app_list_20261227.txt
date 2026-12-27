@@ -1,6 +1,6 @@
 Buge App Manager - Installed App List
 Generated: 2026-12-27 19:52:41
-Total: 401
+Total: 399
 ============================================================
 
 GenMail
@@ -1467,13 +1467,7 @@ Steam
   Package: com.valvesoftware.android.steam.community
   Version: 3.10.14
 
-CK_sally
-  Package: com.watchfacestudio.ck_sally
-  Version: 1.0.0
 
-Outdoor_activity
-  Package: com.watchfacestudio.outdoor_activity
-  Version: 2.0.0
 
 LILO来乐
   Package: com.wensheng.lilo
