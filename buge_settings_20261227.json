@@ -1,0 +1,31 @@
+{
+  "appVersion": "14.106.173",
+  "customLabels": [],
+  "favorites": [],
+  "settings": {
+    "theme_mode": -1,
+    "language": "",
+    "default_page": "apps",
+    "show_system_apps": false,
+    "show_disabled_apps": true,
+    "show_undeclared_activities": true,
+    "allow_system_ops": true,
+    "auto_update": true,
+    "logging_enabled": false,
+    "hide_nav_labels": false,
+    "installer_name": "",
+    "update_method": "browser",
+    "update_source": "GitHub",
+    "shizuku_provider": "moe.shizuku.privileged.api",
+    "auth_mode": "shizuku",
+    "root_su_path": "su",
+    "dynamic_color": false,
+    "backup_enabled": true,
+    "backup_interval_hours": 0,
+    "backup_location": "content://com.android.externalstorage.documents/tree/primary%3ADocuments",
+    "auto_backup_on_launch": true,
+    "backup_content_mode": "both"
+  },
+  "timestamp": 1798372335016,
+  "version": 1
+}
