@@ -1,3 +1,5 @@
+> **定版更新（2026-12-29）：** Canta 预设定版已更新为 **232 版**，文件 `canta-preset-20261229.json`（预设名 `s26-ultra-261229-232`，232 个包）。此前 202 版（`canta-preset-20261227.json`）作废，不再作为定版/恢复预设；旧文件保留仅供对照。232 版相对 202 版新增 31 个包、移除 1 个（`com.google.android.apps.bard`），无 Knox 相关包。以下历史说明如与本条冲突，以本条为准。
+
 # S26 Ultra App 备份名单
 
 Samsung Galaxy S26 Ultra（SM-S948B，One UI 9.0 / Android 17）已装 App 名单备份，共 **138 个**，导出于 2026-12-13。重置手机后照此恢复。
