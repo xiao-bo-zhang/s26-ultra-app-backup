@@ -1,3 +1,5 @@
+> **名单更新（2026-12-30）：** AppShelf 新导出 `AppShelf-2026-12-30.json`，主空间第三方应用 **119 个**（不含系统包和安全文件夹应用），为当前恢复名单。以下 2026-12-13 的 138 个名单说明为历史记录。
+
 > **定版更新（2026-12-29）：** Canta 预设定版已更新为 **232 版**，文件 `canta-preset-20261229.json`（预设名 `s26-ultra-261229-232`，232 个包）。此前 202 版（`canta-preset-20261227.json`）作废，不再作为定版/恢复预设；旧文件保留仅供对照。232 版相对 202 版新增 31 个包、移除 1 个（`com.google.android.apps.bard`），无 Knox 相关包。以下历史说明如与本条冲突，以本条为准。
 
 # S26 Ultra App 备份名单
@@ -12,6 +14,7 @@ Samsung Galaxy S26 Ultra（SM-S948B，One UI 9.0 / Android 17）已装 App 名�
 |---|---|
 | `AppShelf-2026-12-13.json` | AppShelf 导出的 App 名单（138 个，含名称/包名/版本/来源） |
 | `app-list.md` | 同一份名单的表格版，方便浏览 |
+| `AppShelf-2026-12-30.json` | AppShelf 2026-12-30 导出名单（119 个主空间第三方应用，当前恢复名单） |
 | `orion_identity.osf` | Orion Store 备份（收藏、轨道应用、设置） |
 | `AppShelf_1.38.3.apk` | AppShelf 1.38.3 安装包（F-Droid 版，230 KB） |
 
