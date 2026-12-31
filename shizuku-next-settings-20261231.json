@@ -1,0 +1,257 @@
+{
+  "format": "shizuku-next-settings",
+  "version": 1,
+  "exportedAt": "2026-12-31T15:20:55+0800",
+  "appVersion": "14.0.48-next",
+  "settings": {
+    "adb_fallback": {
+      "type": "boolean",
+      "value": true
+    },
+    "labs_kept_FIREWALL": {
+      "type": "string_set",
+      "value": []
+    },
+    "hiding_restore_delay_seconds": {
+      "type": "int",
+      "value": 2
+    },
+    "dhizuku_sharing_user_disabled": {
+      "type": "boolean",
+      "value": false
+    },
+    "adb_without_developer_options_after_start": {
+      "type": "boolean",
+      "value": true
+    },
+    "system_start_method": {
+      "type": "string",
+      "value": "exploit"
+    },
+    "module_repo_sort_z_to_a": {
+      "type": "boolean",
+      "value": false
+    },
+    "firewall_blocked_packages": {
+      "type": "string_set",
+      "value": []
+    },
+    "hiding_apps_DEVELOPER_OPTIONS": {
+      "type": "string_set",
+      "value": [
+        "com.zhongan.ibank",
+        "hk.com.hsbc.hsbchkmobilebanking",
+        "hk.com.hsbc.hsbchkrewards"
+      ]
+    },
+    "hiding_apps_USB_DEBUGGING": {
+      "type": "string_set",
+      "value": [
+        "com.zhongan.ibank",
+        "hk.com.hsbc.hsbchkmobilebanking",
+        "hk.com.hsbc.hsbchkrewards"
+      ]
+    },
+    "auto_disable_usb_debugging": {
+      "type": "boolean",
+      "value": false
+    },
+    "auto_disable_wireless_debugging": {
+      "type": "boolean",
+      "value": false
+    },
+    "hiding_hidden_keys": {
+      "type": "string_set",
+      "value": []
+    },
+    "always_show_navigation_bar": {
+      "type": "boolean",
+      "value": true
+    },
+    "start_method": {
+      "type": "int",
+      "value": 1
+    },
+    "forced_start_attempts": {
+      "type": "int",
+      "value": 0
+    },
+    "module_repo_sort_a_to_z": {
+      "type": "boolean",
+      "value": false
+    },
+    "hiding_apps_WIRELESS_DEBUGGING": {
+      "type": "string_set",
+      "value": [
+        "com.zhongan.ibank",
+        "hk.com.hsbc.hsbchkmobilebanking",
+        "hk.com.hsbc.hsbchkrewards"
+      ]
+    },
+    "black_night_theme": {
+      "type": "boolean",
+      "value": false
+    },
+    "module_source_shizu-configs": {
+      "type": "string",
+      "value": "HmnDev-Tech\/ShizuConfigs"
+    },
+    "dhizuku_mode": {
+      "type": "boolean",
+      "value": false
+    },
+    "labs_gate_FIREWALL": {
+      "type": "boolean",
+      "value": false
+    },
+    "legacy_pairing": {
+      "type": "boolean",
+      "value": true
+    },
+    "hiding_apps_ACCESSIBILITY": {
+      "type": "string_set",
+      "value": [
+        "com.zhongan.ibank",
+        "hk.com.hsbc.hsbchkmobilebanking",
+        "hk.com.hsbc.hsbchkrewards"
+      ]
+    },
+    "adb_paired": {
+      "type": "boolean",
+      "value": true
+    },
+    "module_source_tasker-permissions-module": {
+      "type": "string",
+      "value": "gmm96\/tasker-permissions-module"
+    },
+    "labs_sort_order_APPS": {
+      "type": "string",
+      "value": "RECENTLY_UPDATED"
+    },
+    "night_mode": {
+      "type": "int",
+      "value": -1
+    },
+    "module_repo_sort_stars_high_to_low": {
+      "type": "boolean",
+      "value": true
+    },
+    "start_on_boot": {
+      "type": "boolean",
+      "value": true
+    },
+    "force_wireless_debugging": {
+      "type": "boolean",
+      "value": true
+    },
+    "hiding_apps_VPN": {
+      "type": "string_set",
+      "value": [
+        "com.android.bankabc"
+      ]
+    },
+    "labs_sort_order_AUTOSTART": {
+      "type": "string",
+      "value": "RECENTLY_INSTALLED"
+    },
+    "labs_pinned_apps": {
+      "type": "string_set",
+      "value": [
+        "com.arslan.shizuwall"
+      ]
+    },
+    "tcp_mode": {
+      "type": "boolean",
+      "value": true
+    },
+    "module_repo_sort_stars_low_to_high": {
+      "type": "boolean",
+      "value": false
+    },
+    "module_allow_background": {
+      "type": "boolean",
+      "value": true
+    },
+    "adb_without_developer_options": {
+      "type": "boolean",
+      "value": false
+    },
+    "amoled_background_only": {
+      "type": "boolean",
+      "value": true
+    },
+    "wait_for_wifi": {
+      "type": "boolean",
+      "value": true
+    },
+    "module_access_mode": {
+      "type": "string",
+      "value": "full"
+    },
+    "firewall_mobile_only_packages": {
+      "type": "string_set",
+      "value": [
+        "com.arslan.shizuwall"
+      ]
+    },
+    "dhizuku_limited_mode": {
+      "type": "boolean",
+      "value": true
+    },
+    "force_dark_system_theme": {
+      "type": "boolean",
+      "value": true
+    },
+    "rotation_enabled": {
+      "type": "boolean",
+      "value": false
+    },
+    "labs_gate_AUTOSTART": {
+      "type": "boolean",
+      "value": true
+    },
+    "watchdog": {
+      "type": "boolean",
+      "value": true
+    },
+    "labs_kept_AUTOSTART": {
+      "type": "string_set",
+      "value": [
+        "com.android.chrome"
+      ]
+    },
+    "hiding_restart_on_open": {
+      "type": "boolean",
+      "value": true
+    },
+    "force_dark_apps": {
+      "type": "string_set",
+      "value": [
+        "ai.today.android.app",
+        "com.samsung.android.bixby.agent",
+        "com.samsung.knox.securefolder",
+        "hello.litiaotiao.app"
+      ]
+    },
+    "log_pulled_up_to": {
+      "type": "long",
+      "value": 0
+    },
+    "force_dark_enabled": {
+      "type": "boolean",
+      "value": false
+    }
+  },
+  "accessibility": {
+    "pinned": {
+      "type": "string",
+      "value": "moe.shizuku.privileged.api\/moe.shizuku.manager.adb.AdbPairingAccessibilityService:li.songe.gkd\/com.google.android.accessibility.selecttospeak.SelectToSpeakServiceCompanion:eu.darken.sdmse\/eu.darken.sdmse.automation.core.AutomationService:com.orion.store\/com.orion.store.platform.CacheCleanerService:bitpit.launcher\/bitpit.launcher.lock_screen.LockScreenService"
+    },
+    "enabled": {
+      "type": "boolean",
+      "value": true
+    }
+  },
+  "bookmarks": {},
+  "autostart": []
+}
