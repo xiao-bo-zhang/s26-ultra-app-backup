@@ -1,7 +1,7 @@
 {
   "format": "shizuku-next-settings",
   "version": 1,
-  "exportedAt": "2026-12-31T15:20:55+0800",
+  "exportedAt": "2026-12-31T17:58:28+0800",
   "appVersion": "14.0.48-next",
   "settings": {
     "adb_fallback": {
@@ -142,7 +142,7 @@
     },
     "force_wireless_debugging": {
       "type": "boolean",
-      "value": true
+      "value": false
     },
     "hiding_apps_VPN": {
       "type": "string_set",
@@ -182,7 +182,7 @@
     },
     "wait_for_wifi": {
       "type": "boolean",
-      "value": true
+      "value": false
     },
     "module_access_mode": {
       "type": "string",
@@ -203,6 +203,10 @@
       "value": true
     },
     "rotation_enabled": {
+      "type": "boolean",
+      "value": false
+    },
+    "auto_disable_usb_debugging_after_start": {
       "type": "boolean",
       "value": false
     },
